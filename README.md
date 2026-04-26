@@ -8,5 +8,8 @@ This project demonstrates how 3D graphics work at a fundamental level using:
 - Perspective projection
 - Depth sorting
 
-👉 Read the full breakdown here:  
-https://goodnotes.hashnode.dev/i-built-a-mini-3d-rendering-engine-using-just-canvas-math?utm_source=hashnode&utm_medium=feed
+👉 **Read the full breakdown:**  
+https://goodnotes.hashnode.dev/i-built-a-mini-3d-rendering-engine-using-just-canvas-math  
+
+👉 **Live Demo:**  
+https://nurul-hasan27.github.io/canvas-3d-renderer/
