@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>3D Viewer</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div id="container">
+
+    <!-- Left: canvas + image -->
+    <div id="parent">
+        <img id="bg_image" src="project.png" alt="bg image" onerror="this.style.display='none'">
+        <div id="canvas_container">
+            <canvas id="game"></canvas>
+        </div>
+        <div id="hint">Drag to rotate</div>
+    </div>
+
+    <!-- Right: customize panel -->
+    <div id="customize_panel">
+        <div class="panel_title">customize</div>
+
+        <!-- Vertex Section -->
+        <div class="section_label">Vertex &mdash; (in range of -40 to 40)</div>
+        <div class="section_box">
+            <div class="vertex_header">
+                <span class="col_index">index</span>
+                <span class="col_coord">x</span>
+                <span class="col_coord">y</span>
+                <span class="col_coord">z</span>
+                <span class="col_action"></span>
+            </div>
+            <div id="vertex_list"></div>
+            <div class="add_row">
+                <button class="icon_btn pencil_btn" title="Add vertex" onclick="addVertex()">&#9998;</button>
+            </div>
+        </div>
+
+        <!-- Lines Section -->
+        <div class="section_label">Lines &mdash; (join by index of vertex)</div>
+        <div class="section_box">
+            <div id="lines_list"></div>
+            <div class="add_row">
+                <button class="icon_btn pencil_btn" title="Add line" onclick="showAddLineForm()">&#9998;</button>
+            </div>
+        </div>
+
+        <!-- Toggle Section -->
+        <div class="section_label">Toggle</div>
+        <div class="toggle_row">
+            <button class="toggle_btn active" id="btn_points" onclick="toggleFeature('points')">Points</button>
+            <button class="toggle_btn active" id="btn_lines"  onclick="toggleFeature('lines')">Lines</button>
+            <button class="toggle_btn active" id="btn_color"  onclick="toggleFeature('color')">Color</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
